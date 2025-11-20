@@ -1,5 +1,6 @@
 {
   "name": "vite-react-app",
+  "homepage": "https://ryohei-oshitani-kccs.github.io/react-test01",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -7,7 +8,8 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "npm run build"
   },
   "dependencies": {
     "react": "^19.2.0",
